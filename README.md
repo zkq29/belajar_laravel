@@ -1,4 +1,4 @@
-# 🔴 Belajar Laravel – Multi-Halaman & Dark Mode
+# 🔴 Belajar Laravel
 
 ![Laravel](https://img.shields.io/badge/Laravel-13-red?style=for-the-badge&logo=laravel)
 ![PHP](https://img.shields.io/badge/PHP-8.2-blue?style=for-the-badge&logo=php)
