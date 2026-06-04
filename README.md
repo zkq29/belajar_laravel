@@ -21,25 +21,7 @@ Website ini dirancang sebagai latihan praktikum dan dasar pengembangan aplikasi 
 
 ---
 
-## 🌐 Demo Halaman
 
-> Placeholder screenshot (ganti dengan screenshot asli saat ada)
-
-### Beranda – Light Mode
-
-![Beranda Light](https://via.placeholder.com/800x400?text=Beranda+Light+Mode)
-
-### Beranda – Dark Mode
-
-![Beranda Dark](https://via.placeholder.com/800x400?text=Beranda+Dark+Mode)
-
-### Portofolio
-
-![Portofolio](https://via.placeholder.com/800x400?text=Portofolio)
-
-### Blog
-
-![Blog](https://via.placeholder.com/800x400?text=Blog)
 
 ---
 
